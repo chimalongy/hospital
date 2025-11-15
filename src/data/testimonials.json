@@ -1,0 +1,29 @@
+[
+  {
+    "id": 1,
+    "name": "Robert Martinez",
+    "treatment": "Cardiac Surgery",
+    "rating": 5,
+    "comment": "The care I received was exceptional. Dr. Johnson and her team saved my life with their expertise and compassion.",
+    "age": 58,
+    "image": "/api/placeholder/100/100"
+  },
+  {
+    "id": 2,
+    "name": "Jennifer Kim",
+    "treatment": "Pediatric Care",
+    "rating": 5,
+    "comment": "Dr. Rodriguez has been our family pediatrician for years. Her dedication to children's health is remarkable.",
+    "age": 34,
+    "image": "/api/placeholder/100/100"
+  },
+  {
+    "id": 3,
+    "name": "David Thompson",
+    "treatment": "Orthopedic Surgery",
+    "rating": 5,
+    "comment": "My knee replacement surgery was successful thanks to Dr. Wilson's skilled hands and the excellent rehab team.",
+    "age": 62,
+    "image": "/api/placeholder/100/100"
+  }
+]

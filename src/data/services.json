@@ -1,0 +1,30 @@
+[
+  {
+    "id": 1,
+    "title": "Emergency Care",
+    "description": "24/7 emergency medical services with state-of-the-art facilities and expert trauma team.",
+    "icon": "FaAmbulance",
+    "features": ["24/7 Availability", "Trauma Center", "ICU Support"]
+  },
+  {
+    "id": 2,
+    "title": "Cardiology",
+    "description": "Comprehensive heart care including diagnostics, treatment, and preventive cardiology.",
+    "icon": "FaHeartbeat",
+    "features": ["Echocardiography", "Cardiac Surgery", "Rehabilitation"]
+  },
+  {
+    "id": 3,
+    "title": "Pediatrics",
+    "description": "Specialized care for children from infancy through adolescence.",
+    "icon": "FaBaby",
+    "features": ["Well-child Visits", "Vaccinations", "Development Tracking"]
+  },
+  {
+    "id": 4,
+    "title": "Orthopedics",
+    "description": "Advanced bone and joint care with minimally invasive surgical options.",
+    "icon": "FaBone",
+    "features": ["Joint Replacement", "Sports Medicine", "Physical Therapy"]
+  }
+]

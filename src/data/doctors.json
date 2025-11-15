@@ -1,0 +1,46 @@
+[
+  {
+    "id": 1,
+    "name": "Dr. Sarah Johnson",
+    "specialization": "Cardiologist",
+    "experience": 15,
+    "education": "MD, Harvard Medical School",
+    "image": "/api/placeholder/300/300",
+    "bio": "Board-certified cardiologist with over 15 years of experience in preventive cardiology and heart disease treatment.",
+    "rating": 4.9,
+    "patients": 2500
+  },
+  {
+    "id": 2,
+    "name": "Dr. Michael Chen",
+    "specialization": "Neurologist",
+    "experience": 12,
+    "education": "MD, Johns Hopkins University",
+    "image": "/api/placeholder/300/300",
+    "bio": "Specialized in neurological disorders with focus on minimally invasive treatments and patient-centered care.",
+    "rating": 4.8,
+    "patients": 1800
+  },
+  {
+    "id": 3,
+    "name": "Dr. Emily Rodriguez",
+    "specialization": "Pediatrician",
+    "experience": 10,
+    "education": "MD, Stanford University",
+    "image": "/api/placeholder/300/300",
+    "bio": "Dedicated to children's health with expertise in developmental pediatrics and preventive care.",
+    "rating": 4.9,
+    "patients": 3200
+  },
+  {
+    "id": 4,
+    "name": "Dr. James Wilson",
+    "specialization": "Orthopedic Surgeon",
+    "experience": 18,
+    "education": "MD, Mayo Medical School",
+    "image": "/api/placeholder/300/300",
+    "bio": "Expert in joint replacement and sports medicine with innovative surgical techniques.",
+    "rating": 4.7,
+    "patients": 2200
+  }
+]
